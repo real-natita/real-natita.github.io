@@ -1,5 +1,5 @@
 {
- "key": "c9780ce",
+ "key": "36d7ccd9",
  "stars": 0,
  "contributions": 27,
  "repos": 9,
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 1
  },
  "pins": [],
