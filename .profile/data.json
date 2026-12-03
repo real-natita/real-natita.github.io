@@ -1,5 +1,5 @@
 {
- "key": "29723655",
+ "key": "db30db4",
  "stars": 0,
  "contributions": 27,
  "repos": 9,
@@ -116,9 +116,13 @@
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
