@@ -1,6 +1,6 @@
 {
- "key": "cd4c4ad6",
- "stars": 0,
+ "key": "ad0f30d5",
+ "stars": 1,
  "contributions": 27,
  "repos": 9,
  "followers": 0,
@@ -23,43 +23,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -131,8 +94,21 @@
    {
     "c": 0,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -146,7 +122,7 @@
    "url": "https://github.com/real-natita/fakelock",
    "text": "CatCrypt — полноэкранный пранк-локер на Python/tkinter. Без шифрования, без сети, выход по Ctrl+Q",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": [
     "prank",
